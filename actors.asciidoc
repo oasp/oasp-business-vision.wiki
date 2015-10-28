@@ -1,9 +1,10 @@
 The following list of actors shall be self explaining. We introduce personas for each actor to create better user stories.
 
-* Customer: Henriette
-* Waiter: Willy
-* Driver: Travis
-* Cook: Gerard
-* Chief (Admin): 
+* *Customer* Henriette
+* *Waiter* Willy
+* *Driver* Travis
+* *Cook* Gerard
+* *Chief (Admin)* Janet
+* *SW-Provider* (not used)
 
 Barkeeper has been dropped.
