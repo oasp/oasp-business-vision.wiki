@@ -2,11 +2,7 @@
 
 === link:actors[Actors/Roles]
 
-=== Restaurant Domains
-* Operations
-* Social
-* Masterdata
-* Analytics
+=== link:domains[Restaurant Domains]
 
 === Business components
 * Operations (OP)
