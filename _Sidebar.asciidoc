@@ -1,20 +1,20 @@
-Overview
+=== Overview
 
-Actors/Roles
+=== Actors/Roles
 * Customer
 * Waiter
 * Cook
 * Chief (Admin)
 
-Restaurant Domains
+=== Restaurant Domains
 * Operations
 * Masterdata
 * Analytics
 
-Business components
+=== Business components
 
 
-CustomerViews
+=== CustomerViews
 * ViewRestaurantHome
 * ViewMenu
 * ViewOrder
