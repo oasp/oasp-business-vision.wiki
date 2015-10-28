@@ -6,3 +6,5 @@ Requirements are defined in short *user stories*. These are structured in *busin
 
 The requirements backlog is being maintained in this WIKI for one reason: to make it easy and allow contributions from the community.
 
+A first shot on a restaurant simulation prototype is on: https://troom.capgemini.com/sites/vcc/devon/restaurant-sim-0.49/start.html
+
