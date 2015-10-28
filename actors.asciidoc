@@ -1,4 +1,4 @@
-The list of actors shall be self explanaining.
+The list of actors shall be self explaining.
 
 * Customer
 * Waiter
