@@ -1,9 +1,9 @@
-The list of actors shall be self explaining.
+The following list of actors shall be self explaining. We introduce personas for each actor to create better user stories.
 
-* Customer
-* Waiter
-* Driver
-* Cook
-* Chief (Admin)
+* Customer: Henriette
+* Waiter: Willy
+* Driver: Travis
+* Cook: Gerard
+* Chief (Admin): 
 
 Barkeeper has been dropped.
