@@ -1,10 +1,27 @@
 The following list of actors shall be self explaining. We introduce personas for each actor to create better user stories.
 
-* *Customer* Henriette
-* *Waiter* Willy
-* *Driver* Travis
-* *Cook* Gerard
-* *Chief (Admin)* Janet
-* *SW-Provider* (not used)
+*Customer* Henriette
+
+A hungry customer as part of a larger group taking a seat in the restaurant or somebody ordering for take away or somebody ordering for delivery. Most customers are happy ordering with their mobile phone but can also call the waiter to the table. Customers today use any chance to interact with other customers in the same location. They also vote on their restaurant experience.
+
+*Waiter* Willy
+
+The waiter is responsible to serve customers on a set of tables in the restaurant. He receives orders in a order-list which is the main part of the waiters dashboard. He is happy serving customers and getting high votes that provide him a good share of the monthly bonus.
+
+*Driver* Travis
+
+Riding a fast E-Bike our driver delivers outdoor orders in town. He is using a mobile device to stay in touch with the restaurant. His geoposition is up to date.
+
+*Cook* Gerard
+
+Our famous cook is continuously inventing and trying new recipies. He is in charge to prepare orders.
+
+*Chief (Admin)* Janet
+
+The chief is the manager of a single restaurant and in full control of the daily business as well as long term planning, financials and reporting.
+
+*SW-Provider* (not used)
+
+The software-service provider is a modern franchise service provider that is maintaining the tenants using his software.
 
 Barkeeper has been dropped.
