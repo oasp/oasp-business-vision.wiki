@@ -1,7 +1,0 @@
-This WIKI provides *requirements* that make up the *business scenario and vision for a comprehensive restaurant example*. 
-
-It's purpose is not to implement this vision via a defined roadmap. Instead to prepare for the event a technical aspect (e.g. Maps integration) needs to be introduced to OASP and needs to find a suitable business scenario to showcase the technical solution (surely a nice and reasonable business scenario is a lot more presentable too).
-
-Requirements are defined in short *user stories*. These are structured in *business domains*, *business components* and *use cases*. User stories remain very brief and may be backed by UI prototypes and data models. We do not look for a specification here. User stories / Features may link to issues that shall be created as soon as a demand grows to implement it.
-
-The requirements backlog is being maintained in this WIKI for one reason: to make it easy and allow contributions from the community.
