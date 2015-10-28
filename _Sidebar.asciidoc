@@ -1,0 +1,31 @@
+Overview
+
+Actors/Roles
+* Customer
+* Waiter
+* Cook
+* Chief (Admin)
+
+Restaurant Domains
+* Operations
+* Masterdata
+* Analytics
+
+Business components
+
+
+CustomerViews
+* ViewRestaurantHome
+* ViewMenu
+* ViewOrder
+* ViewReserveTable
+* ViewCallWaiter
+WaiterViews
+
+
+
+
+
+
+
+
