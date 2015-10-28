@@ -13,34 +13,35 @@
 * Analytics
 
 === Business components
-* Operations
-** Operations:TableManagement
-** Operations:OrderManagement
-** Operations:PaymentsManagement
-** Operations:OutdoorDeliveryManagement
-** Operations:StaffScheduleManagement
-** Operations:IngredientsManagement
-** Operations:EventManagement
-** Operations:InternalMessaging
-* Social
-** Social:GeneralFeedback
-** Social:RecipeFeedback
-** Social:Votings
-*Financial (not used)
-* Masterdata
-** Masterdata:TenantManagement
-** Masterdata:MenuManagement
-** Masterdata:RecipeManagement
-** Masterdata:StaffManagement
-* Analytics (not used)
+* Operations (OP)
+** OP:TableManagement
+** OP:OrderManagement
+** OP:PaymentsManagement
+** OP:OutdoorDeliveryManagement
+** OP:StaffScheduleManagement
+** OP:IngredientsManagement
+** OP:EventManagement
+** OP:InternalMessaging
+* Social (SO)
+** SO:GeneralFeedback
+** SO:RecipeFeedback
+** SO:Votings
+* Financial (FI) (not used)
+* Masterdata (MD)
+** MD:TenantManagement
+** MD:MenuManagement
+** MD:RecipeManagement
+** MD:StaffManagement
+* Analytics (AN) (not used)
 
 === CustomerViews
-* ViewRestaurantHome
-* ViewMenu
-* ViewOrder
-* ViewReserveTable
-* ViewCallWaiter
+* View:RestaurantHome
+* View:Menu
+* View:Order
+* View:ReserveTable
+* View:CallWaiter
 === WaiterViews
+
 
 
 
