@@ -8,6 +8,6 @@ Assume, this software already serves the majority of restaurants in town. Each r
 * *Mobile channel* is provided to the customer.
 * *Analytics* is shown by providing real time dashboards for a single, but also across restaurants.
 * *Cloud* the software is in the public cloud, provides a service API and connects to other cloud services.
-* *Internet of Things* Customers can connect, the outdoor delivery drivers are geo-local Plates use RFID to update state in the dish-supply chain.
+* *Internet of Things* The Restaurant you sit in is determined automatically. Customers can connect with each other. The outdoor delivery drivers are geolocated. Plates use RFID to update state in the dish-supply chain.
 
 Plates with RFID? Don't take the use-cases too serious! The whole is a fancy showcase on serious software technology. It is not complete and it is not valid in all regards. Still it provides a concept which probably mainly attracts the Y-Generation. You yourself can still utilize the waiter and pay cash :-)
