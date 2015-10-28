@@ -47,17 +47,29 @@
 * View:ReserveTable
 * View:Register
 * Function:CallWaiter
+
 === Views Waiter
 * View:WaiterDashboard
+* View:TakeOrder
+* View:ReceivePayment
+* View:TodaysMenu
+
 === Views Cook
-* View:OrderDashboard
-* View:Recipies
+* View:CookDashboard
+* View:RecipieManagement
+
 === Views Chief
 * View:ChiefDashboard
-
-
-
-
-
+* View:DispatchOutdoorDelivery
+* View:ManageOffers
+* View:ManageMenu
+* View:ManageSpecialOffers
+* View:ManageInventory
+* View:ManageCampaign
+* View:ManageStaff
+* View:ManageStaffSchedule
+* View:ManageTables
+* View:Analytics
+* View:InternalMessages
 
 
