@@ -11,20 +11,27 @@
 ** OP:PaymentsManagement
 ** OP:OutdoorDeliveryManagement
 ** OP:StaffScheduleManagement
-** OP:IngredientsManagement
+** OP:InventoryManagement
 ** OP:EventManagement
 ** OP:InternalMessaging
+** OP:FleetManagement
+* Masterdata (MD)
+** MD:OfferManagement
+** MD:SpecialOfferManagement
+** MD:RecipeManagement
+** MD:StaffManagement
+** MD:ProviderManagement
+** MD:FranchiseManagement
 * Social (SO)
 ** SO:GeneralFeedback
 ** SO:RecipeFeedback
 ** SO:Votings
 * Financial (FI) (not used)
-* Masterdata (MD)
-** MD:TenantManagement
-** MD:MenuManagement
-** MD:RecipeManagement
-** MD:StaffManagement
-* Analytics (AN) (not used)
+* Analytics (AN)
+** AN: RevenueGrowth
+** AN: CostGrowth
+** AN: ProfitGrowth
+** AN: InventoryValue
 
 === CustomerViews
 * View:RestaurantHome
