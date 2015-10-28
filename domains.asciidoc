@@ -1,0 +1,8 @@
+The restaurant management is structured in business domains. 
+
+* Operations: Is dealing with all use cases that belong to the restaurants daily operations like taking and delivering orders.
+* Social: Is dealing with social functionality, like votings and tweets that is integrated with the restaurant software. Not all data of this domain is stored within the restaurant.
+* Masterdata: Is dealing with long term stable, infrequently changed data.
+* Financials: Is dealing with the boring part of the restaurant. We skip that.
+* Analytics: Is dealing with analytics use cases that allow monitoring various KPIs on all other domains.
+
