@@ -4,14 +4,10 @@ The OASP shall simulate a software for managing restaurants with a modern approa
 
 Assume, this software already serves the majority of restaurants in town. Each restaurant manages it's individual business with it. It provides a self service frontend to the customer, a dashboard with tasks to the waiter and extensive functionality for the chief to manage operations, payment, offers and inventory, campaigns and a lot more.
 
-*Social integration* is shown via voting options, twitter and facebook integration. Social logins are supported.
-
-*Mobile channel* is provided to the customer.
-
-*Analytics* is shown by providing real time dashboards for a single, but also across restaurants.
-
-*Cloud* the software is in the public cloud, provides a service API and connects to other cloud services.
-
-*Internet of Things* Tables are Things with a state. Plates use RFID to update state in the dish-supply chain.
+* *Social integration* is shown via voting options, twitter and facebook integration. Social logins are supported.
+* *Mobile channel* is provided to the customer.
+* *Analytics* is shown by providing real time dashboards for a single, but also across restaurants.
+* *Cloud* the software is in the public cloud, provides a service API and connects to other cloud services.
+* *Internet of Things* Customers can connect, the outdoor delivery drivers are geo-local Plates use RFID to update state in the dish-supply chain.
 
 Plates with RFID? Don't take the use-cases too serious! The whole is a fancy showcase on serious software technology. It is not complete and it is not valid in all regards. Still it provides a concept which probably mainly attracts the Y-Generation. You yourself can still utilize the waiter and pay cash :-)
