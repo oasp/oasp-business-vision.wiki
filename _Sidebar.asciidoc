@@ -1,10 +1,6 @@
 === link:overview[Overview]
 
-=== Actors/Roles
-* Customer
-* Waiter
-* Cook
-* Chief (Admin)
+=== link:actors[Actors/Roles]
 
 === Restaurant Domains
 * Operations
