@@ -6,42 +6,49 @@
 
 === Business components
 * Operations (OP)
-** OP:TableManagement
-** OP:OrderManagement
-** OP:PaymentsManagement
-** OP:OutdoorDeliveryManagement
-** OP:StaffScheduleManagement
-** OP:InventoryManagement
-** OP:EventManagement
-** OP:InternalMessaging
-** OP:FleetManagement
+** TableManagement
+** OrderManagement
+** PaymentsManagement
+** OutdoorDeliveryManagement
+** StaffScheduleManagement
+** InventoryManagement
+** EventManagement
+** InternalMessaging
+** FleetManagement
 * Masterdata (MD)
-** MD:OfferManagement
-** MD:SpecialOfferManagement
-** MD:RecipeManagement
-** MD:StaffManagement
-** MD:ProviderManagement
-** MD:FranchiseManagement
+** OfferManagement
+** SpecialOfferManagement
+** RecipeManagement
+** StaffManagement
+** ProviderManagement
+** FranchiseManagement
 * Social (SO)
-** SO:GeneralFeedback
-** SO:RecipeFeedback
-** SO:Votings
+** GeneralFeedback
+** RecipeFeedback
+** Votings
 * Financial (FI) (not used)
 * Analytics (AN)
-** AN: RevenueGrowth
-** AN: CostGrowth
-** AN: ProfitGrowth
-** AN: InventoryValue
+** RevenueGrowth
+** CostGrowth
+** ProfitGrowth
+** InventoryValue
 
-=== CustomerViews
+=== Views Customer 
 * View:RestaurantHome
 * View:Menu
-* View:Order
+* View:OrderDetail
+* View:OutdoorOrderDetail
+* View:OrderPayment
 * View:ReserveTable
-* View:CallWaiter
-=== WaiterViews
-
-
+* View:Register
+* Function:CallWaiter
+=== Views Waiter
+* View:WaiterDashboard
+=== Views Cook
+* View:OrderDashboard
+* View:Recipies
+=== Views Chief
+* View:ChiefDashboard
 
 
 
