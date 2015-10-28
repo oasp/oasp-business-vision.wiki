@@ -1,6 +1,6 @@
 Vision for a comprehensive software example! Please contribute! Please think big! 
 
-The OASP shall simulate a software for managing restaurants with a modern approach. We call our examplery restaurant the SMACT restaurant, where SMACT is a well known term for impactful technologies: Social, Mobile, Analytics, Cloud and (Internet of) Things. The simulation sets requirements for a showcase software imlementation using the OASP software framework.
+The OASP shall simulate a software for managing restaurants with a modern approach. We call our examplery restaurant the SMACT restaurant, where SMACT is a well known term for impactful technologies: Social, Mobile, Analytics, Cloud and (Internet of) Things. 
 
 Assume, this software already serves the majority of restaurants in town. Each restaurant manages it's individual business with it. It provides a self service frontend to the customer, a dashboard with tasks to the waiter and extensive functionality for the chief to manage operations, payment, offers and inventory, campaigns and a lot more.
 
