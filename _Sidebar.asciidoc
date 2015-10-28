@@ -5,33 +5,34 @@
 === link:domains[Restaurant Domains]
 
 === Business components
-* Operations (OP)
-** TableManagement
-** OrderManagement
-** PaymentsManagement
-** OutdoorDeliveryManagement
-** StaffScheduleManagement
-** InventoryManagement
-** EventManagement
-** InternalMessaging
-** FleetManagement
-* Masterdata (MD)
-** OfferManagement
-** SpecialOfferManagement
-** RecipeManagement
-** StaffManagement
-** ProviderManagement
-** FranchiseManagement
-* Social (SO)
-** GeneralFeedback
-** RecipeFeedback
-** Votings
-* Financial (FI) (not used)
-* Analytics (AN)
-** RevenueGrowth
-** CostGrowth
-** ProfitGrowth
-** InventoryValue
+
+=== BC:Operations (OP)
+* TableManagement
+* OrderManagement
+* PaymentsManagement
+* OutdoorDeliveryManagement
+* StaffScheduleManagement
+* InventoryManagement
+* EventManagement
+* InternalMessaging
+* FleetManagement
+=== BC:Masterdata (MD)
+* OfferManagement
+* SpecialOfferManagement
+* RecipeManagement
+* StaffManagement
+* ProviderManagement
+* FranchiseManagement
+=== BC:Social (SO)
+* GeneralFeedback
+* RecipeFeedback
+* Votings
+=== BC:Financial (FI) (not used)
+=== BC:Analytics (AN)
+* RevenueGrowth
+* CostGrowth
+* ProfitGrowth
+* InventoryValue
 
 === Views Customer 
 * View:RestaurantHome
