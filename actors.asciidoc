@@ -1,0 +1,9 @@
+The list of actors shall be self explanaining.
+
+* Customer
+* Waiter
+* Driver
+* Cook
+* Chief (Admin)
+
+Barkeeper has been dropped.
