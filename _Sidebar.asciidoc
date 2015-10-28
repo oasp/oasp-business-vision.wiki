@@ -16,6 +16,7 @@
 * EventManagement
 * InternalMessaging
 * FleetManagement
+
 === BC:Masterdata (MD)
 * OfferManagement
 * SpecialOfferManagement
@@ -23,11 +24,14 @@
 * StaffManagement
 * ProviderManagement
 * FranchiseManagement
+
 === BC:Social (SO)
 * GeneralFeedback
 * RecipeFeedback
 * Votings
+
 === BC:Financial (FI) (not used)
+
 === BC:Analytics (AN)
 * RevenueGrowth
 * CostGrowth
