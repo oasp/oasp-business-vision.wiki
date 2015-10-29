@@ -1,4 +1,6 @@
-This WIKI provides the *business scenario and vision for a comprehensive restaurant example*. 
+This WIKI provides the 
+
+*business scenario and vision for a comprehensive restaurant example*. 
 
 It's purpose is not to implement this vision via a defined roadmap. Instead to prepare for the event a technical aspect (e.g. Maps integration) needs to be introduced to OASP and needs to find a suitable business scenario to showcase the technical solution (surely a nice and reasonable business scenario is a lot more presentable too).
 
