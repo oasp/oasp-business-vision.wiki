@@ -1,9 +1,9 @@
-This WIKI provides *requirements* that make up the *business scenario and vision for a comprehensive restaurant example*. 
+This WIKI provides the *business scenario and vision for a comprehensive restaurant example*. 
 
 It's purpose is not to implement this vision via a defined roadmap. Instead to prepare for the event a technical aspect (e.g. Maps integration) needs to be introduced to OASP and needs to find a suitable business scenario to showcase the technical solution (surely a nice and reasonable business scenario is a lot more presentable too).
 
-We do not look for a full grown specification here. Instead requirements shall be defined via very brief *use cases*: Title + shortdescription. These are structured in *business components* which are structured in "business domains". Use cases should be backed by views in a UI prototype. Use case implementation is done with the agile construct *user story*. They are defined as issues in the Issue-Backlog as soon as a demand grows to implement it.
+We do not look for a full grown specification here. Instead requirements shall be defined via very brief *use cases*: Title + shortdescription. These are structured in *business components* which are structured in *business domains*. Use cases should be backed by views in a UI prototype. Use case implementation is done with the agile construct *user story*. They are defined as issues in the Issue-Backlog as soon as a demand grows to implement it.
 
-The vision is being maintained in this WIKI for one reason: to make it easy and allow contributions from the community. Please contribute!
+The vision is being maintained in this WIKI for one reason: to make it easy and allow contributions from the community. *Please contribute!*
 
 A first shot on a restaurant simulation prototype is on: https://troom.capgemini.com/sites/vcc/devon/restaurant-sim-0.49/start.html
