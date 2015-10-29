@@ -6,7 +6,7 @@
 
 === Business components
 
-=== BC:Operations (OP)
+=== BC in Operations (OP)
 * TableManagement
 * OrderManagement
 * PaymentsManagement
@@ -17,7 +17,7 @@
 * InternalMessaging
 * FleetManagement
 
-=== BC:Masterdata (MD)
+=== BC in Masterdata (MD)
 * OfferManagement
 * SpecialOfferManagement
 * RecipeManagement
@@ -25,51 +25,19 @@
 * ProviderManagement
 * FranchiseManagement
 
-=== BC:Social (SO)
+=== BC in Social (SO)
 * GeneralFeedback
 * RecipeFeedback
 * Votings
 
-=== BC:Financial (FI) (not used)
+=== BC in Financial (FI) (not used)
 
-=== BC:Analytics (AN)
+=== BC in Analytics (AN)
 * RevenueGrowth
 * CostGrowth
 * ProfitGrowth
 * InventoryValue
 
-=== Views Customer 
-* View:RestaurantHome
-* View:Menu
-* View:OrderDetail
-* View:OutdoorOrderDetail
-* View:OrderPayment
-* View:ReserveTable
-* View:Register
-* Function:CallWaiter
-
-=== Views Waiter
-* View:WaiterDashboard
-* View:TakeOrder
-* View:ReceivePayment
-* View:TodaysMenu
-
-=== Views Cook
-* View:CookDashboard
-* View:RecipieManagement
-
-=== Views Chief
-* View:ChiefDashboard
-* View:DispatchOutdoorDelivery
-* View:ManageOffers
-* View:ManageMenu
-* View:ManageSpecialOffers
-* View:ManageInventory
-* View:ManageCampaign
-* View:ManageStaff
-* View:ManageStaffSchedule
-* View:ManageTables
-* View:Analytics
-* View:InternalMessages
+=== link:views[Views]
 
 === link:further-ideas[Further Ideas]
