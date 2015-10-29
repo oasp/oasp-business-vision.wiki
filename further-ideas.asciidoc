@@ -1,0 +1,4 @@
+Backlog of further ideas to integrate into the restaurant vision:
+
+* Special Happy Hour: Every Monday the price of all alcoholic drinks is lowered by 10% per Hour.
+* Special Discount Lottery: For a special time-range of X weeks that is announced in advanced you get the chance for a "discount lottery". So after the time-range is closed a winning number is chosen by random and if your bill receipt matches the winning number you get a discount (50% or your money back). E.g. the winning number is from 0-9 and matches the last number of your receipt ID. The bill could also carry a QR-Code so the waiter can scan it with his smartphone OASP restaurant app and then the restaurant backend can verify that the bill in the DB really matches the criteria and the paper receipt has not been faked.
